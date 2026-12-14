@@ -59,6 +59,15 @@ scripts/       validate.ts
 DATA_FORMAT.md
 ```
 
-## Deploying
+## Deploying to GitHub Pages
 
-`npm run build` outputs a fully static site in `dist/`. It uses hash routing and relative asset paths, so it works on GitHub Pages, Netlify, or any static host and sub-path with no extra configuration.
+[.github/workflows/deploy.yml](.github/workflows/deploy.yml) builds and publishes the site on every push to `main`. It also runs `validate` and the tests first, so broken course data never goes live.
+
+One-time setup:
+
+1. On GitHub, open the repo, go to **Settings → Pages**, and set **Source** to **GitHub Actions**.
+   - Pages on a **private** repo needs a paid GitHub plan (Pro, Team or Enterprise). On a free account, make the repo public.
+2. Push to `main`, or run the workflow by hand from the **Actions** tab.
+3. The site goes live at `https://<user>.github.io/<repo>/`.
+
+The build uses hash routing (`#/…`) and relative asset paths, so it needs no extra configuration. The same `dist/` folder works on any static host (Netlify, Cloudflare Pages, …).
