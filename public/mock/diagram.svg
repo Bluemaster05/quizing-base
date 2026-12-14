@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" font-family="system-ui, sans-serif" font-size="20">
+  <rect width="600" height="200" fill="#eef0f8" rx="16"/>
+  <g fill="#fff" stroke="#4f46e5" stroke-width="3">
+    <rect x="30" y="65" width="140" height="70" rx="10"/>
+    <rect x="230" y="65" width="140" height="70" rx="10"/>
+    <rect x="430" y="65" width="140" height="70" rx="10"/>
+  </g>
+  <g stroke="#4f46e5" stroke-width="3" fill="none" marker-end="url(#a)">
+    <path d="M172 100h50"/><path d="M372 100h50"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0l10 5-10 5z" fill="#4f46e5"/></marker></defs>
+  <g fill="#1b1f2b" text-anchor="middle">
+    <text x="100" y="107">Learn</text><text x="300" y="107">Recall</text><text x="500" y="107">Review</text>
+  </g>
+</svg>
